@@ -1,1 +1,1 @@
-{"updated": "2026-12-31T21:18:18.736968+00:00", "count": 0, "rows": []}
+{"updated": "2027-01-01T03:12:42.025068+00:00", "count": 1, "rows": [{"sport": "icehockey_nhl", "game": "Boston Bruins @ Chicago Blackhawks", "start": "2027-01-01T20:10:00Z", "player": "Charlie McAvoy", "market": "player_shots_on_goal", "line": 1.5, "side": "Under", "book": "fanduel", "odds": 2.0, "proj": 1.5, "n": 34, "p_model": 0.5767, "p_sharp": null, "p_fair": 0.5767, "edge": 0.1534, "kelly": 0.02, "tier": "MODEL-ONLY"}]}
